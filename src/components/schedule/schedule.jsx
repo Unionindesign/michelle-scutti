@@ -121,18 +121,16 @@ const Schedule = () => {
                   alt="ra yoga logo"
                 />
                 <p className="scheduleCardSpan">
-                  <strong>Friday</strong>
+                  <strong>Thursday</strong>
                   <br />
-                  5:30pm Intro to Level 2
-                  <br />
-                  7:30pm Hot Ra - Candlelit
+                  6:45pm Yin Yoga
                 </p>
                 <p className="scheduleCardSpan">
-                  <strong>Saturday</strong>
+                  <strong>Friday</strong>
                   <br />
-                  8:30am Hot Ra
+                  5:30pm Heated Vinyasa
                   <br />
-                  10:00am Intro to Level 2
+                  6:45pm Candlelit Hot Ra
                 </p>
                 <div className="cardFooter">
                   <hr />
